@@ -43,6 +43,8 @@ python tests/test_health_check.py
 ```
 
 ## About
+Description: Plain-language health check for older .NET systems: VB.NET, Web Forms, MVC and WCF. Offline, read-only.
+Topics: dotnet, vbnet, webforms, aspnet, legacy-code, modernization
 
 Built by [Abdul Qayoom Abro](https://github.com/abdulqayoomabro), founder of ITwala. If you have an older .NET system that needs care, [get in touch on LinkedIn](https://www.linkedin.com/in/abdulqayoom-abro/).
 
